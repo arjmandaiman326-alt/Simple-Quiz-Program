@@ -21,6 +21,3 @@ Admin panel to view results & answer keys
 Tech Used:
 Java, File Handling, Exception Handling, Arrays, OOP basics
 
-Contributors:
-Aiman
-Malaika Asif
